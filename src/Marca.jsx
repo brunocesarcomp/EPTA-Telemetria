@@ -1,0 +1,20 @@
+import React from 'react'
+
+// Versão vetorial para o cabeçalho, desenhada com base na referência da equipe.
+export default function Marca() {
+  return <svg className="marca" viewBox="80 180 480 282" role="img" aria-label="EPTA">
+    <defs>
+      <linearGradient id="azuis" x1="0" y1="0" x2="0" y2="1">
+        <stop stopColor="#39caff"/><stop offset="1" stopColor="#fff"/>
+      </linearGradient>
+    </defs>
+    <g fill="url(#azuis)">
+      <path d="M234 270Q251 241 314 213Q390 178 478 196L449 205Q392 198 329 218Q269 236 234 270M255 274Q345 274 444 219Q390 270 292 285Q277 285 255 274"/>
+      <path d="M120 316Q151 278 232 267Q178 280 120 316M122 321Q145 303 193 295Q159 305 122 321M164 334Q230 311 209 296Q184 297 129 347Q71 408 113 436Q67 416 107 360Q142 316 198 296Q236 284 196 321Q259 300 242 273Q267 294 214 315L194 321Q185 330 164 334"/>
+      <path d="M122 439C223 464 442 420 553 429C420 430 211 469 122 439"/>
+      <path d="M132 363L145 343H213L207 363ZM136 371H204L198 391H161L158 403H196L190 424H122Z"/>
+      <path d="M220 363L232 343H292Q311 343 309 361L320 343H393L387 363ZM225 371H309Q304 392 275 392H246L237 424H210ZM336 371H362L348 424H321Z"/>
+      <path d="M416 363L432 343H462L468 363ZM409 371H469L480 424H452L444 392H426L402 424H370Z"/>
+    </g>
+  </svg>
+}
